@@ -1,0 +1,10 @@
+# build output (make.sh)
+*.mp4
+sound.wav
+vo_only.wav
+parts.txt
+
+node_modules/
+__pycache__/
+.env
+.env.*
